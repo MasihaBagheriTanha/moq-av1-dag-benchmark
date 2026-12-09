@@ -1,0 +1,11 @@
+data/
+build/
+outputs/bitstreams/
+outputs/decoded/
+*.ivf
+*.y4m
+*.yuv
+*.mp4
+__pycache__/
+*.pyc
+*.o

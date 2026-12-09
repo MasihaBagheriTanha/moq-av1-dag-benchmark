@@ -1,0 +1,195 @@
+{
+  "regimes": {
+    "30fps": {
+      "gate1_lossless_rate_overhead": {
+        "threshold_pct": 12.0,
+        "dual_dag_vs_ippp_2s_bdrate_vmaf_pct": 36.254,
+        "dual_dag_vs_ippp_1s_bdrate_vmaf_pct": 23.846,
+        "dual_dag_vs_svc_l1t2_bdrate_vmaf_pct": 15.775,
+        "tri_dag_vs_ippp_2s_bdrate_vmaf_pct": 61.396,
+        "svc_l1t2_vs_ippp_2s_bdrate_vmaf_pct": 17.714,
+        "ippp_1s_vs_ippp_2s_bdrate_vmaf_pct": 10.222,
+        "pass": false
+      },
+      "gate2_freeze_reduction": {
+        "thresholds": {
+          "vs_ippp_2s_min_reduction_pct": 50.0,
+          "vs_svc_min_reduction_pct": 40.0
+        },
+        "by_loss_regime": {
+          "loss_2pct": {
+            "freeze_pct_ippp_2s": 70.614,
+            "freeze_pct_ippp_1s": 59.897,
+            "freeze_pct_svc_l1t2": 69.879,
+            "freeze_pct_dual_dag": 63.824,
+            "freeze_pct_tri_dag": 54.033,
+            "dual_reduction_vs_ippp_2s_pct": 9.62,
+            "dual_reduction_vs_svc_pct": 8.66,
+            "pass": false
+          },
+          "loss_5pct": {
+            "freeze_pct_ippp_2s": 88.599,
+            "freeze_pct_ippp_1s": 79.633,
+            "freeze_pct_svc_l1t2": 87.541,
+            "freeze_pct_dual_dag": 84.914,
+            "freeze_pct_tri_dag": 77.846,
+            "dual_reduction_vs_ippp_2s_pct": 4.16,
+            "dual_reduction_vs_svc_pct": 3.0,
+            "pass": false
+          }
+        },
+        "pass": false
+      },
+      "gate3_decoded_playback_vmaf": {
+        "by_loss_regime": {
+          "loss_2pct": {
+            "cq36_decoded_vmaf": {
+              "ippp_2s": 39.825,
+              "ippp_1s": 44.618,
+              "svc_l1t2": 34.179,
+              "dual_dag": 38.754,
+              "tri_dag": 44.192
+            },
+            "beats_all_at_cq36": false,
+            "iso_bitrate_bd_vmaf_delta_4cq": {
+              "dual_dag": {
+                "vs_ippp_2s": 2.439,
+                "vs_ippp_1s": -4.064,
+                "vs_svc_l1t2": 3.83
+              },
+              "tri_dag": {
+                "vs_ippp_2s": 5.701,
+                "vs_ippp_1s": -0.68,
+                "vs_svc_l1t2": 7.309
+              }
+            },
+            "pareto_dominates_all": false
+          },
+          "loss_5pct": {
+            "cq36_decoded_vmaf": {
+              "ippp_2s": 23.674,
+              "ippp_1s": 34.304,
+              "svc_l1t2": 22.473,
+              "dual_dag": 26.578,
+              "tri_dag": 28.905
+            },
+            "beats_all_at_cq36": false,
+            "iso_bitrate_bd_vmaf_delta_4cq": {
+              "dual_dag": {
+                "vs_ippp_2s": 2.804,
+                "vs_ippp_1s": -5.953,
+                "vs_svc_l1t2": 2.965
+              },
+              "tri_dag": {
+                "vs_ippp_2s": 6.766,
+                "vs_ippp_1s": -2.13,
+                "vs_svc_l1t2": 6.843
+              }
+            },
+            "pareto_dominates_all": false
+          }
+        },
+        "pass_cq36_vmaf": false,
+        "pass_iso_bitrate_pareto": false,
+        "pass": false
+      },
+      "regime_overall_pass": false
+    },
+    "60fps": {
+      "gate1_lossless_rate_overhead": {
+        "threshold_pct": 12.0,
+        "dual_dag_vs_ippp_2s_bdrate_vmaf_pct": 40.82,
+        "dual_dag_vs_ippp_1s_bdrate_vmaf_pct": 30.126,
+        "dual_dag_vs_svc_l1t2_bdrate_vmaf_pct": 18.75,
+        "tri_dag_vs_ippp_2s_bdrate_vmaf_pct": 70.553,
+        "svc_l1t2_vs_ippp_2s_bdrate_vmaf_pct": 18.647,
+        "ippp_1s_vs_ippp_2s_bdrate_vmaf_pct": 8.466,
+        "pass": false
+      },
+      "gate2_freeze_reduction": {
+        "thresholds": {
+          "vs_ippp_2s_min_reduction_pct": 50.0,
+          "vs_svc_min_reduction_pct": 40.0
+        },
+        "by_loss_regime": {
+          "loss_2pct": {
+            "freeze_pct_ippp_2s": 76.39,
+            "freeze_pct_ippp_1s": 66.408,
+            "freeze_pct_svc_l1t2": 74.854,
+            "freeze_pct_dual_dag": 69.617,
+            "freeze_pct_tri_dag": 60.631,
+            "dual_reduction_vs_ippp_2s_pct": 8.87,
+            "dual_reduction_vs_svc_pct": 7.0,
+            "pass": false
+          },
+          "loss_5pct": {
+            "freeze_pct_ippp_2s": 91.634,
+            "freeze_pct_ippp_1s": 86.262,
+            "freeze_pct_svc_l1t2": 90.799,
+            "freeze_pct_dual_dag": 89.008,
+            "freeze_pct_tri_dag": 84.422,
+            "dual_reduction_vs_ippp_2s_pct": 2.87,
+            "dual_reduction_vs_svc_pct": 1.97,
+            "pass": false
+          }
+        },
+        "pass": false
+      },
+      "gate3_decoded_playback_vmaf": {
+        "by_loss_regime": {
+          "loss_2pct": {
+            "cq36_decoded_vmaf": {
+              "ippp_2s": 34.556,
+              "ippp_1s": 43.336,
+              "svc_l1t2": 33.602,
+              "dual_dag": 36.442,
+              "tri_dag": 43.76
+            },
+            "beats_all_at_cq36": true,
+            "iso_bitrate_bd_vmaf_delta_4cq": {
+              "dual_dag": {
+                "vs_ippp_2s": 5.744,
+                "vs_ippp_1s": -1.119,
+                "vs_svc_l1t2": 5.63
+              },
+              "tri_dag": {
+                "vs_ippp_2s": 6.788,
+                "vs_ippp_1s": 0.059,
+                "vs_svc_l1t2": 7.213
+              }
+            },
+            "pareto_dominates_all": true
+          },
+          "loss_5pct": {
+            "cq36_decoded_vmaf": {
+              "ippp_2s": 20.386,
+              "ippp_1s": 24.797,
+              "svc_l1t2": 21.902,
+              "dual_dag": 22.398,
+              "tri_dag": 24.148
+            },
+            "beats_all_at_cq36": false,
+            "iso_bitrate_bd_vmaf_delta_4cq": {
+              "dual_dag": {
+                "vs_ippp_2s": 3.352,
+                "vs_ippp_1s": -4.331,
+                "vs_svc_l1t2": -1.187
+              },
+              "tri_dag": {
+                "vs_ippp_2s": 6.487,
+                "vs_ippp_1s": -0.982,
+                "vs_svc_l1t2": 1.769
+              }
+            },
+            "pareto_dominates_all": false
+          }
+        },
+        "pass_cq36_vmaf": false,
+        "pass_iso_bitrate_pareto": false,
+        "pass": false
+      },
+      "regime_overall_pass": false
+    }
+  },
+  "overall_killtest_pass": false
+}

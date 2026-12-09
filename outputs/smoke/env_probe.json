@@ -1,0 +1,51 @@
+{
+  "python_version": "3.10.22",
+  "python_executable": "/home/stud/masiha/.conda/envs/moq-killtest/bin/python",
+  "conda_prefix": "/home/stud/masiha/.conda/envs/moq-killtest",
+  "env_conda_prefix": "/home/stud/masiha/.conda/envs/moq-killtest",
+  "cpu_count": 128,
+  "cpu_model": "Intel(R) Xeon(R) Gold 5218 CPU @ 2.30GHz",
+  "gcc": {
+    "gcc_path": "/usr/bin/gcc",
+    "version_line": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+  },
+  "libaom": {
+    "aom_encoder_h_exists": true,
+    "aomcx_h_exists": true,
+    "libaom_so_exists": true,
+    "libaom_so_realpath": "/home/stud/masiha/.conda/envs/moq-killtest/lib/libaom.so.3.14.1",
+    "version_str": "v3.14.1",
+    "build_config": "cmake ../ -G \"Unix Makefiles\" -DAOM_TARGET_CPU=x86_64 -DENABLE_DOCS=OFF -DENABLE_EXAMPLES=ON -DENABLE_TESTS=OFF"
+  },
+  "ffmpeg": {
+    "ffmpeg_path": "/home/stud/masiha/.conda/envs/moq-killtest/bin/ffmpeg",
+    "version_line": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "has_libdav1d_decoder": true,
+    "has_libaom_decoder": true,
+    "has_psnr_filter": true,
+    "has_ssim_filter": true,
+    "has_libvmaf_listed": false,
+    "has_libvmaf_exec_ok": false,
+    "libvmaf_error": null,
+    "supports_fps_mode_passthrough": true
+  },
+  "ffmpeg_vmaf_fallback": {
+    "ffmpeg_path": "/home/stud/masiha/.local/bin/ffmpeg",
+    "version_line": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+    "has_libdav1d_decoder": true,
+    "has_libaom_decoder": true,
+    "has_psnr_filter": true,
+    "has_ssim_filter": true,
+    "has_libvmaf_listed": true,
+    "has_libvmaf_exec_ok": true,
+    "libvmaf_error": null,
+    "supports_fps_mode_passthrough": true
+  },
+  "python_packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.2",
+    "pandas": "2.3.3",
+    "scikit-image": "0.25.2",
+    "tqdm": "4.70.0"
+  }
+}
